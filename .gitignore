@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment Variables
+.env
+.env.local
+
+# API Keys (보안)
+*_api_key.txt
+credentials.json
+config.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+experiments.db
+
+# LangChain / Vector DB
+chroma_db/
+vectorstore/
+*.faiss
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+logs/
+
+# Claude Code (개인 설정 파일 제외)
+# claude_desktop_config.json은 예제로 포함하되, 실제 API 키는 제거
+
+# Temp files
+*.tmp
+temp/
